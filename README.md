@@ -1,6 +1,17 @@
 # Olá, eu sou o Wallace Oppikofer 👋
 
-**Desenvolvedor Front-end** e fundador da **[Oppikofer • Studio Web](https://oppikoferstudioweb.vercel.app)** — estúdio focado no desenvolvimento de **landing pages de alta conversão, sites institucionais multipáginas, catálogos digitais interativos e experiências mobile-first** sob medida.
+**Desenvolvedor Front-end** focado na criação de interfaces rápidas, responsivas e centradas na experiência do usuário (**UI/UX**).
+
+Também atuo à frente da **[Oppikofer • Studio Web](https://oppikoferstudioweb.vercel.app)**, meu estúdio autoral onde projeto, desenvolvo e coloco em produção soluções web reais — de sites institucionais multipáginas a catálogos interativos e landing pages sob medida.
+
+---
+
+### 💡 Foco Técnico
+
+- **Arquitetura Mobile-First & Responsividade:** interfaces planejadas para fluidez em smartphones, tablets e desktops.
+- **JavaScript & Manipulação de DOM:** calculadoras dinâmicas, filtros em tempo real, carrinhos/sacolas de pedido, modais e formulários interativos sem dependência de frameworks pesados.
+- **UI/UX & Animações Performáticas:** hierarquia visual clara, microinterações e scroll storytelling com **GSAP** e **Lenis**.
+- **Versionamento & Deploy Contínuo:** fluxo organizado com **Git**, **GitHub** e publicação automatizada na **Vercel**.
 
 ---
 
@@ -18,22 +29,23 @@
 
 ### 🚀 Projetos em Destaque
 
-| Projeto | Categoria | Demo ao Vivo |
+| Projeto | Destaques Técnicos | Links |
 | :--- | :--- | :--- |
-| **Oppikofer • Studio Web** | Portfólio oficial, simulador de orçamento & propostas | [oppikoferstudioweb.vercel.app](https://oppikoferstudioweb.vercel.app) |
-| **Viana & Alencar Advogados** | Site institucional multipáginas & triagem multicanal | [demo-advocacia-institucional.vercel.app](https://demo-advocacia-institucional.vercel.app) |
-| **Atelier Lumière** | Landing page para salão com seletor de combos | [demo-salao-beleza-lemon.vercel.app](https://demo-salao-beleza-lemon.vercel.app) |
-| **Aura Semijoias** | Catálogo digital com filtro, sacola e pedido no WhatsApp | [demo-catalogo-digital.vercel.app](https://demo-catalogo-digital.vercel.app) |
-| **Origem Café** | Landing page imersiva com scroll storytelling (Lenis + GSAP) | [demo-cafeteria-origem.vercel.app](https://demo-cafeteria-origem.vercel.app) |
-| **Lucas 5 Anos • Aranhaverso** | Convite digital mobile-first em estilo HQ com RSVP & GPS | [demo-festa-infantil.vercel.app](https://demo-festa-infantil.vercel.app) |
-| **Barbearia Viking** | Site comercial com apresentação de serviços e agendamento | [demo-barbearia-seven.vercel.app](https://demo-barbearia-seven.vercel.app) |
-| **Hamburgueria Bull** | Cardápio digital interativo com montagem de pedido | [demo-hamburgueria-eight.vercel.app](https://demo-hamburgueria-eight.vercel.app) |
-| **Clínica Premium** | Landing page para área de saúde & estética | [demo-clinica-premium.vercel.app](https://demo-clinica-premium.vercel.app) |
-| **Convite de Casamento** | Convite digital elegante com confirmação de presença | [demo-convite-casamento.vercel.app](https://demo-convite-casamento.vercel.app) |
+| **Oppikofer • Studio Web** | Simulador dinâmico de orçamento, carrossel mobile/filtros por nicho e gerador de propostas | [Demo](https://oppikoferstudioweb.vercel.app) · [Código](https://github.com/oppikoferstudioweb/oppikofer.studioweb) |
+| **Viana & Alencar Advogados** | Arquitetura institucional multipáginas, hero responsivo adaptativo e modal de triagem multicanal | [Demo](https://demo-advocacia-institucional.vercel.app) · [Código](https://github.com/oppikoferstudioweb/demo-advocacia-institucional) |
+| **Atelier Lumière** | Seletor interativo de combos de serviços, cálculo dinâmico e modal concierge | [Demo](https://demo-salao-beleza-lemon.vercel.app) · [Código](https://github.com/oppikoferstudioweb/demo-salao-beleza) |
+| **Aura Semijoias** | Catálogo com filtros por categoria, seleção de variações (banho/numeração), sacola e checkout WhatsApp | [Demo](https://demo-catalogo-digital.vercel.app) · [Código](https://github.com/oppikoferstudioweb/demo-catalogo-digital) |
+| **Origem Café** | Scroll storytelling com **Lenis + GSAP**, animações sincronizadas e cardápio interativo | [Demo](https://demo-cafeteria-origem.vercel.app) · [Código](https://github.com/oppikoferstudioweb/demo-cafeteria-origem) |
+| **Lucas 5 Anos • Aranhaverso** | Interface mobile-first em estilo HQ, álbum interativo em cards, contador em tempo real, RSVP e `IntersectionObserver` | [Demo](https://demo-festa-infantil.vercel.app) · [Código](https://github.com/oppikoferstudioweb/demo-festa-infantil) |
+| **Barbearia Viking** | Vitrine comercial responsiva, galeria visual e fluxo direto para agendamento | [Demo](https://demo-barbearia-seven.vercel.app) · [Código](https://github.com/oppikoferstudioweb/demo-barbearia) |
+| **Hamburgueria Bull** | Cardápio digital com adicionais dinâmicos, carrinho em tempo real e envio estruturado de pedido | [Demo](https://demo-hamburgueria-eight.vercel.app) · [Código](https://github.com/oppikoferstudioweb/demo-hamburgueria) |
+| **Clínica Premium** | Landing page com foco em legibilidade, autoridade visual e conversão para agendamento | [Demo](https://demo-clinica-premium.vercel.app) · [Código](https://github.com/oppikoferstudioweb/demo-clinica-premium) |
+| **Convite de Casamento** | Contagem regressiva, confirmação de presença (RSVP), lista de presentes e rotas via GPS | [Demo](https://demo-convite-casamento.vercel.app) · [Código](https://github.com/oppikoferstudioweb/demo-convite-casamento) |
 
 ---
 
 ### 📫 Contato
 
+- 💼 **LinkedIn:** [linkedin.com/in/oppikofer](https://www.linkedin.com/in/oppikofer)
 - 🌐 **Portfólio:** [oppikoferstudioweb.vercel.app](https://oppikoferstudioweb.vercel.app)
 - 📸 **Instagram:** [@oppikofer_studioweb](https://instagram.com/oppikofer_studioweb)
